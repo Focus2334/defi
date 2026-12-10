@@ -9,7 +9,7 @@
 дампы **`data.binance.vision`** остаются доступными и содержат те же данные (klines и
 fundingRate) в виде месячных ZIP-файлов. В библиотеке `fractal-defi` загрузчика для дампов нет.
 
-### Решение
+### Решение 
 
 В проекте реализован загрузчик
 [`src/basis_trading/binance_vision.py`](../src/basis_trading/binance_vision.py):
