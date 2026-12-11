@@ -99,6 +99,10 @@ def build_pdf() -> Path:
     pdf.multi_cell(0, 6, "Spot-perpetual basis strategy on ETH/USDT with inverse-volatility "
                          "leverage sizing. Reproducible research on fractal-defi.",
                    new_x=XPos.LMARGIN, new_y=YPos.NEXT)
+    pdf.ln(1)
+    pdf.set_font("DejaVu", "B", 11)
+    pdf.multi_cell(0, 6, "Курзаев Данила, Алексей Жирнов",
+                   new_x=XPos.LMARGIN, new_y=YPos.NEXT)
     pdf.ln(2)
 
     # ---- Abstract ----
