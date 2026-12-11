@@ -131,8 +131,3 @@ python scripts/make_plots.py
 | 10 | References | [`docs/references.md`](docs/references.md) |
 | 19 | Whitepaper | [`paper/`](paper/) |
 | 14 | LLM transparency | [`docs/llm_transcript.md`](docs/llm_transcript.md) |
-
-## Лицензия и цитирование
-
-Проект использует `fractal-defi` (BSD-3-Clause). Если вы ссылаетесь на библиотеку в академической
-работе, используйте её `CITATION.cff`.
